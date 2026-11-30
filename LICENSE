@@ -1,18 +1,19 @@
-Amadioha Free Use License 1.0
+Amadioha Free Use License 2.0
 
-Copyright (c) 2026 sebastined (github.com/sebastined), the owner of Amadioha
-(the "Licensor"). All rights reserved.
+Copyright (c) 2026 Ogasabi Nig Ltd, a company incorporated in Nigeria, the
+owner of Amadioha (the "Licensor"). All rights reserved.
 
-This license covers Amadioha in every form the Licensor makes it available:
-the standalone edition (Amadioha SOC), the managed service provider edition
-(Amadioha MSP), the agents, container images, Linux packages, Helm charts,
-install bundles and documentation, including any source code they contain
-(together, the "Software").
+This license covers Amadioha's standalone edition (Amadioha SOC), the agents,
+container images, Linux packages, Helm charts, install bundles and
+documentation the Licensor publishes with it, including any source code they
+contain (together, the "Software"). It does not cover the managed service
+provider edition (Amadioha MSP, its amadioha-msp-* images and packages),
+which is licensed only under the Amadioha MSP License, for a fee.
 
-In short: you may use the Software free of charge, for your own organisation
-and, with the MSP edition, to serve your clients. You do not own it: you may
-not copy, change, take apart or redistribute it. It is free until the
-Licensor makes it paid, with notice. The sections below are the terms.
+In short: you may use the Software free of charge, to protect your own
+organisation and to monitor other organisations as a service. You do not own
+it: you may not copy, change, take apart or redistribute it. It is free until
+the Licensor makes it paid, with notice. The sections below are the terms.
 
 
 1. Acceptance
@@ -30,9 +31,9 @@ non-exclusive, non-transferable, non-sublicensable license to:
   (a) install and run the Software, as the Licensor publishes it, on systems
       you control, for any number of hosts and users;
 
-  (b) use it to protect your own organisation and, with the MSP edition, to
-      provide security monitoring services to your clients, including giving
-      them access to its console to see their own data; and
+  (b) use it to protect your own organisation and to provide security
+      monitoring services to other organisations, including giving them
+      access to the console of an installation that monitors them; and
 
   (c) make the copies (a) and (b) need, such as backups, copies for disaster
       recovery, and mirrors of the published images and packages inside your
@@ -57,17 +58,20 @@ You may not, and may not let anyone else:
 
   (d) offer the Software, or a product built on it, to third parties as a
       product, a hosted platform, or a white-labelled service that they
-      operate or administer themselves (providing your own managed security
-      services under section 2(b) is allowed);
+      operate or administer themselves (providing your own security
+      monitoring services under section 2(b) is allowed);
 
   (e) remove, hide or change any copyright, license or trademark notice, or
       the Amadioha name and branding in the Software;
 
   (f) use the Software, its code or its design to build, or to train, a
-      competing product; or
+      competing product;
 
   (g) get around any license key or other technical limit the Licensor adds
-      in a later version.
+      in a later version; or
+
+  (h) use the MSP edition under this license: it needs the Amadioha MSP
+      License.
 
 
 4. Ownership
@@ -84,8 +88,7 @@ your data to the Licensor.
 5. Fees
 
 The Software is free of charge for now. The Licensor may decide at any time
-that the Software, an edition, a feature or a later version requires a paid
-license.
+that the Software, a feature or a later version requires a paid license.
 
   (a) For versions you already use, the Licensor will announce the fee at
       least ninety (90) days before it applies, in the release notes and on
@@ -118,7 +121,7 @@ those components, and nothing in this license limits the rights they give you.
 This license ends automatically if you breach it. The Licensor may also end
 it, for everyone or for one licensee, with ninety (90) days' notice; an end
 because of fees follows section 5. When it ends, you must stop using the
-Software and delete your copies. Sections 3, 4 and 6 to 11 survive.
+Software and delete your copies. Sections 3, 4 and 6 to 12 survive.
 
 
 9. No warranty
@@ -141,12 +144,19 @@ before the claim, which while it is free is nothing. Where the law does not
 allow these limits, they apply as far as it does.
 
 
-11. General
+11. Governing law
+
+This license is governed by the laws of the Federal Republic of Nigeria. The
+courts of Nigeria have exclusive jurisdiction over any dispute about it.
+
+
+12. General
 
 If any provision is unenforceable, the rest stays in force. This license is
 the whole agreement about its subject. The Licensor may publish new versions
 of this license; each version of the Software is governed by the license it
-ships with, unless you accept a newer one. Export control and sanctions laws
-that apply to you apply to your use of the Software.
+ships with, unless you accept a newer one. Versions of the Software released
+under the Amadioha Free Use License 1.0 stay under it. Export control and
+sanctions laws that apply to you apply to your use of the Software.
 
 Questions about this license: chat@ikenga.ng

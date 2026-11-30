@@ -1,0 +1,215 @@
+Amadioha MSP License 1.0
+
+Copyright (c) 2026 Ogasabi Nig Ltd, a company incorporated in Nigeria, the
+owner of Amadioha (the "Licensor"). All rights reserved.
+
+This license covers the managed service provider edition of Amadioha
+(Amadioha MSP): its container images (amadioha-msp-*), packages, install
+bundles and documentation, including any source code they contain (together,
+the "MSP Software"). The agents and the standalone edition are licensed
+under the Amadioha Free Use License.
+
+In short: the MSP Software is paid. You may use it to serve your clients
+while you hold an order and a valid licence key, for the number of endpoints
+you paid for. You do not own it: you may not copy, change, take apart or
+redistribute it. The sections below are the terms.
+
+
+1. Order and acceptance
+
+This license applies to you once the Licensor accepts your order: a quote,
+invoice or agreement stating the number of Endpoints, the term and the fees
+(an "Order"). By installing or using the MSP Software you agree to this
+license. If you use it on behalf of an organisation, you agree for that
+organisation, and "you" means it too. Using the MSP Software without an
+Order is not licensed.
+
+
+2. Definitions
+
+  (a) "Endpoint": a host, virtual machine, container node or other machine
+      that sends logs or figures to the MSP Software in a calendar month,
+      counted once whatever the number of its agents, as the MSP Software's
+      console counts it.
+
+  (b) "Client": an organisation you provide services to with the MSP
+      Software.
+
+  (c) "Licence key": the signed key the Licensor issues for an Order, stating
+      the licensee, the number of Endpoints and the end of the term.
+
+
+3. What you may do
+
+While your Order is in force and paid, the Licensor grants you a worldwide,
+non-exclusive, non-transferable, non-sublicensable license to:
+
+  (a) install and run the MSP Software, as the Licensor publishes it, on
+      systems you control;
+
+  (b) use it to provide security monitoring services to your Clients,
+      including giving them access to its console to see their own data, for
+      up to the number of Endpoints in your Order; and
+
+  (c) make the copies (a) and (b) need, such as backups, copies for disaster
+      recovery, and mirrors of the published images and packages inside your
+      own network.
+
+
+4. Licence keys and limits
+
+  (a) The Licensor issues a Licence key for each Order. You install it in the
+      MSP Software, which checks it on your own systems: nothing is sent to
+      the Licensor.
+
+  (b) The MSP Software counts your Endpoints and shows the count beside the
+      number in your Licence key.
+
+  (c) Above the number in your Licence key, or more than thirty (30) days
+      after its term ends, the MSP Software keeps monitoring every Endpoint
+      already enrolled, but enrolls no new Endpoints or Clients until a valid
+      Licence key for enough Endpoints is installed.
+
+  (d) To add Endpoints, order more: the Licensor then issues a new Licence
+      key. A Licence key is for your use only; you may not share it.
+
+
+5. Fees and payment
+
+  (a) Fees are per Endpoint per month, in euros, as your Order states,
+      payable in advance for its term (monthly or yearly), within the time
+      the invoice gives.
+
+  (b) Fees exclude taxes. You pay any value added tax, withholding tax or
+      similar tax that applies, except taxes on the Licensor's income;
+      where the law makes you withhold tax, you gross up the payment so the
+      Licensor receives the full fee, unless the Order says otherwise.
+
+  (c) Fees are not refundable, except where the law requires or this
+      license says.
+
+  (d) The Licensor may change its prices for renewals by telling you at least
+      sixty (60) days before the renewal.
+
+
+6. Term and renewal
+
+Your Order runs for the term it states, and renews for the same term unless
+you or the Licensor give notice at least thirty (30) days before it ends. If
+fees are unpaid thirty (30) days after they fall due, the Licensor may
+withhold new Licence keys and, after telling you, end this license under
+section 13.
+
+
+7. What you may not do
+
+You may not, and may not let anyone else:
+
+  (a) copy, modify, adapt, translate or make derivative works of the MSP
+      Software, except configuring it through the settings and files its
+      documentation describes;
+
+  (b) extract, decompile, disassemble or reverse-engineer the MSP Software or
+      its source code, except to the extent applicable law expressly permits
+      despite this restriction;
+
+  (c) sell, resell, rent, lease, lend, publish, redistribute or sublicense the
+      MSP Software or any part of it, except the copies section 3(c) allows;
+
+  (d) offer the MSP Software, or a product built on it, to third parties as a
+      product, a hosted platform, or a white-labelled service that they
+      operate or administer themselves (providing your own security
+      monitoring services under section 3(b) is allowed);
+
+  (e) use it for more Endpoints than your Order, or get around a Licence key
+      or any other technical limit;
+
+  (f) remove, hide or change any copyright, license or trademark notice, or
+      the Amadioha name and branding in the MSP Software; or
+
+  (g) use the MSP Software, its code or its design to build, or to train, a
+      competing product.
+
+
+8. Updates and support
+
+While your Order is in force and paid, you may install the MSP Software's
+updates and new versions as the Licensor publishes them. Support is
+included only where your Order includes it, at the level it states.
+
+
+9. Your data and your Clients
+
+You and your Clients own your data. The MSP Software runs on your systems and
+does not send your data, or your Clients' data, to the Licensor; the Licensor
+does not process it for you. You are responsible to your Clients for the
+services you provide them, under your own contracts and the data protection
+laws that apply to you.
+
+
+10. Ownership, feedback and third-party software
+
+The MSP Software is licensed, not sold. The Licensor owns it, its source
+code, designs and documentation, and all intellectual property rights in
+them, and keeps every right this license does not expressly grant. If you
+send the Licensor feedback, it may use it without restriction or obligation.
+The MSP Software includes third-party components under their own licenses,
+listed in THIRD_PARTY_NOTICES.md, and detection rules from SigmaHQ under the
+Detection Rule License 1.1; those licenses govern those components.
+
+
+11. Warranty
+
+For thirty (30) days from each Order, the Licensor warrants that the MSP
+Software works substantially as its documentation describes. If it does not,
+and you tell the Licensor within that time, the Licensor will fix it or, if
+it cannot, end the Order and refund the fees you paid for the rest of its
+term; that is your only remedy under this warranty. Otherwise the MSP
+Software is provided "as is", without warranty of any kind, express or
+implied, including merchantability, fitness for a particular purpose,
+non-infringement, and that it will detect every threat or vulnerability. You
+are responsible for how you deploy, configure and rely on it.
+
+
+12. Limitation of liability
+
+To the fullest extent the law allows, neither party is liable for any
+indirect, incidental, special, consequential or punitive damages, or for lost
+profits, revenue, data or business, arising out of the MSP Software or this
+license, even if told such damages were possible. Each party's total
+liability is limited to the fees you paid under this license in the twelve
+(12) months before the claim. These limits do not apply to your fees due, or
+to a breach of section 7. Where the law does not allow these limits, they
+apply as far as it does.
+
+
+13. Termination
+
+Either party may end this license if the other breaches it and does not put
+the breach right within thirty (30) days of being told. When it ends, you
+have thirty (30) days to move your and your Clients' data out; then you must
+stop using the MSP Software and delete your copies. Sections 5 (for fees
+due), 7, 9, 10, 12, 14 and 15 survive.
+
+
+14. Earlier free versions
+
+Versions of the MSP edition released before 1.0.0-rc.5-msp were licensed
+free of charge under the Amadioha Free Use License 1.0. As its section 5
+allows, the Licensor announced in the 1.0.0-rc.5-msp release notes that from
+the date stated there, at least ninety (90) days after that announcement,
+continued use of those versions requires an Order under this license.
+
+
+15. Governing law and general
+
+This license is governed by the laws of the Federal Republic of Nigeria. The
+courts of Nigeria have exclusive jurisdiction over any dispute about it. If
+any provision is unenforceable, the rest stays in force. This license and
+your Order are the whole agreement about their subject; where they differ,
+the Order prevails. The Licensor may publish new versions of this license;
+each Order is governed by the version in force when it was accepted, until it
+renews. Export control and sanctions laws that apply to you apply to your use
+of the MSP Software.
+
+Questions about this license, and orders: chat@ikenga.ng

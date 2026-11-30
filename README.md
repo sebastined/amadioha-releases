@@ -16,6 +16,9 @@ not public.
 | `amadioha-soc` `.deb` and `.rpm` | The server as a package, for Ubuntu, Debian and the RHEL family (Rocky, Alma, RHEL, Fedora) |
 | `amadioha-agent` `.deb` and `.rpm` | The Linux agent that sends a host's logs and metrics to the server |
 | `SHA256SUMS-packages` | The packages' checksums |
+| `amadioha-install-native.sh` | From 1.0.0-rc.5: installs Amadioha without Docker, from the packages below, after checking their signature |
+| `amadioha-soc-indexer`, `-manager`, `-dashboard` `.deb` and `.rpm` | From 1.0.0-rc.5: the server as native packages (systemd services, no Docker), per architecture |
+| `SHA256SUMS-native-<arch>` | The native packages' checksums |
 | `amadioha-agent-<version>.tgz` | The agent's Helm chart, for Kubernetes |
 | `*.sigstore.json`, `cosign.pub` | Signatures of the checksum files, and the key to check them with (below) |
 
@@ -55,6 +58,17 @@ and on the RHEL family:
 curl -fsSLO "$base/amadioha-soc-$version-1.noarch.rpm" && sudo dnf install "./amadioha-soc-$version-1.noarch.rpm"
 sudo amadioha-soc-setup --admin-email you@example.com
 ```
+
+Without Docker (from 1.0.0-rc.5), on Ubuntu 22.04, 24.04 or 26.04, Debian 12
+or 13, or RHEL 9 or 10 and its rebuilds:
+
+```sh
+curl -fsSLO "$base/amadioha-install-native.sh"
+sudo bash amadioha-install-native.sh --admin-email you@example.com
+```
+
+It checks the release's signature and each vendor's repository key before it
+installs anything.
 
 `install.sh` generates every secret, creates the first admin and prints how to
 sign in. `INSTALL.md` in the bundle covers TLS for agents, single sign-on,
@@ -97,6 +111,12 @@ cosign verify-blob --key cosign.pub --bundle SHA256SUMS.sigstore.json SHA256SUMS
 
 ## Licence
 
-Amadioha is free to use under the Amadioha Free Use License 1.0 (`LICENSE`).
-It includes third-party software under its own licences
+From 1.0.0-rc.5, the standalone edition, the agents and the charts are free
+to use, including to monitor other organisations as a service, under the
+Amadioha Free Use License 2.0 (`LICENSE`, also in `licenses/`). The MSP
+edition is paid, under the Amadioha MSP License 1.0
+(`licenses/Amadioha-MSP-License-1.0.txt`); see
+[licensing](https://amadioha.ikenga.ng/licensing). Releases up to rc.4 were
+published under the Amadioha Free Use License 1.0. Amadioha is owned and
+licensed by Ogasabi Nig Ltd. It includes third-party software under its own licences
 (`THIRD_PARTY_NOTICES.md`).
